@@ -1,0 +1,51 @@
+body {
+  background: linear-gradient(135deg, #1db954, #191414);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.player {
+  background: #111;
+  width: 300px;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+.player img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.controls button {
+  font-size: 24px;
+  margin: 10px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  color: #1db954;
+}
+
+.progress-container {
+  background: #333;
+  height: 6px;
+  border-radius: 5px;
+  margin: 15px 0;
+  cursor: pointer;
+}
+
+.progress {
+  background: #1db954;
+  height: 100%;
+  width: 0%;
+  border-radius: 5px;
+}
